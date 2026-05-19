@@ -1,0 +1,23 @@
+package baitap.oop;
+
+public class Department {
+    private int id;
+    private String name;
+
+    public Department(int id, String name) {
+        this.id = id;
+        this.name = name;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void printInfo() {
+        System.out.println("Department ID: " + id + ", Name: " + name);
+    }
+}
